@@ -1,0 +1,14 @@
+.pio
+.vscode/
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+secrets/
+
+# Private keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
